@@ -82,8 +82,7 @@ Los habitantes del Planeta Bomber vivían en paz, protegidos por 5 espíritus, h
 
 * Torre central: ![Torre central](https://i.imgur.com/N8MAMTH.gif) 
 
-* Puente: ![Puente](https://media.discordapp.net/attachments/646012727248289802/817449194457006100/Bridge.png) 
-***
+* Puente: ![Puente](https://media.discordapp.net/attachments/646012727248289802/817455206584418344/Bridge.png)
 
 ## Level 1-3:
 
@@ -127,7 +126,7 @@ Los habitantes del Planeta Bomber vivían en paz, protegidos por 5 espíritus, h
 
 * Torre central: ![Torre central](https://i.imgur.com/N8MAMTH.gif) 
 
-* Puente: ![Puente](https://media.discordapp.net/attachments/646012727248289802/817449194457006100/Bridge.png) 
+* Puente: ![Puente](https://media.discordapp.net/attachments/646012727248289802/817455206584418344/Bridge.png)
 
 ## Level 1-Boss:
 
