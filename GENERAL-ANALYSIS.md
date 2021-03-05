@@ -1,0 +1,33 @@
+El Mega Bomberman es un juego de acción de ciencia ficción donde el personaje tiene que ir moviéndose por un escenario estatico, con scroll lateral que sigue al personaje en su movimiento.  Este tipo de juego requiere de un poco de estrategia, ya que las explosiones de las bombas te pueden dañar a ti mismo, además de los enemigos. Con un número limitado a 4  vidas, no es un juego complicado, pero requiere de algo de tu atención.
+
+Perfil Tecnico:
+
+•	CPU:
+
+o	Motorola 68000 de 16 bits a 7,61 MHz (PAL) o 7,67 MHz (NTSC). Es el procesador central de Mega Drive.
+
+o	Zilog Z80 de 8 bits a 3,55 MHz (PAL) o 3,58 MHz (NTSC). 
+
+•	Memoria
+
+o	RAM principal: 64 Kb.
+
+o	RAM de Vídeo: 64 Kb.
+
+o	RAM de Sonido: 8 Kb.
+
+•	Gráficos
+
+o	Un procesador VDP (Video Display Processor) es el encargado de generar y manejar los gráficos (sprites, planos de scroll, etc.).
+
+o	Resolución: 320 x 224, 256 x 224, 320 x 240 (solo para algunos juegos adaptados a sistemas PAL).
+
+o	Paleta: 512, de los cuales podrán elegirse 61 para mostrarse simultáneamente con una configuración habitual, a menos que se apliquen modos especiales; 
+
+o	Colores simultáneos en pantalla: 61 
+
+o	Sprites simultáneos en pantalla: 80/64.
+
+•	Sonido
+
+o	Chip de sonido principal de 6 canales FM Yamaha YM2612.
