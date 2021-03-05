@@ -1,5 +1,6 @@
 El Mega Bomberman es un juego de acción de ciencia ficción donde el personaje tiene que ir moviéndose por un escenario estatico, con scroll lateral que sigue al personaje en su movimiento.  Este tipo de juego requiere de un poco de estrategia, ya que las explosiones de las bombas te pueden dañar a ti mismo, además de los enemigos. Con un número limitado a 4  vidas, no es un juego complicado, pero requiere de algo de tu atención.
 
+![](https://upload.wikimedia.org/wikipedia/commons/a/a1/Sega-Mega-Drive-JP-Mk1-Console-Set.jpg)![](https://as01.epimg.net/meristation/imagenes/2009/04/01/album/1238572500_572500_000001_album_normal.jpg)
 
 **Perfil Tecnico:**
 
