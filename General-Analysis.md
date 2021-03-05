@@ -46,3 +46,5 @@ La versión de Mega Drive tuvo algunas diferencias, como menos opciones en el mo
 La versión original del juego fue relanzada para la Consola Virtual, pero solamente los japoneses tuvieron acceso al juego hasta 2009. Fuera de Japón, su predecesor, Bomberman '93, fue lanzada en su lugar. La versión de la TurboGrafx-16 fue lanzada para los norteamericanos que tenían acceso a la Consola Virtual como un juego importado el 23 de marzo de 2009.
 La versión de la TurboGrafx-16 fue lanzada en la PlayStation Network Japonesa el 15 de julio de 2009 para la PlayStation 3 y la PlayStation Portable.
 Bomberman '94 fue el último título HuCard en ser realizado y lanzado por Hudson Soft, los diseñadores originales de la PC Engine.
+
+![Bomberman '94](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxvmN2fBXXs6AXIEjPkN_Te_FSWUgCGRBelQ&usqp=CAU)
