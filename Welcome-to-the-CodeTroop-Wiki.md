@@ -1,5 +1,5 @@
-Welcome to the CodeTroop wiki!
+Welcome to the CodeTr
 
-![](https://i.imgur.com/DBtwi8S.png)
+![](https://i.imgur.com/17djyaF.mp4)
 
 ![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png)
