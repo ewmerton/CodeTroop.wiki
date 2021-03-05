@@ -1,18 +1,18 @@
-### Historia:
+## Historia:
 
 Los habitantes del Planeta Bomber vivían en paz, protegidos por 5 espíritus, hasta que el malvado Bagular y su ejército de robots lo invadieron. Las imágenes de los espíritus, la fuente de los poderes mágicos de los espíritus fueron destruidos, partiendo al Planeta Bomberman en 5 partes. Bomberman llega para restaurar las imágenes de los espíritus y reunir todas las partes del Planeta Bomber.
 
 ![Seleccion de mundo](https://i0.wp.com/jumafas.files.wordpress.com/2006/12/el-mundo-partido.jpg)
 
 
-### Level 1-1:
-Enemies:
+## Level 1-1:
+### Enemies:
 
 * Conejo: ![Conejo](https://i.imgur.com/lU79flO.gif)
 
 * Robot:![Robot](https://i.imgur.com/sIHunTI.gif)
 
-Items:
+### Items:
 
 * Huevo: ![Huevo](https://i.imgur.com/dSLMqlj.png)
 
@@ -24,7 +24,9 @@ Items:
 
 ![power](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Powerups.png?raw=true)
 
-Objetos destruibles:
+* Trozo final: 
+
+### Objetos destruibles:
 
 * Torre: ![Torre](https://i.imgur.com/OfRbHVz.png)
 
@@ -32,15 +34,15 @@ Objetos destruibles:
 
 * Flor amarilla: ![Flor amarilla](https://i.imgur.com/aN0r5IY.png)
 
-Edificios:
+### Estructuras:
 
 * Torre central: ![Torre central](https://i.imgur.com/N8MAMTH.gif) 
 
 ***
 
-### Level 1-2:
+## Level 1-2:
 
-Enemies:
+### Enemies:
 
 * Robot:![Robot](https://i.imgur.com/sIHunTI.gif)
 
@@ -48,7 +50,7 @@ Enemies:
 
 * Enemigo volador:
 
-Items:
+### Items:
 
 * Huevo: ![Huevo](https://i.imgur.com/dSLMqlj.png)
 
@@ -60,11 +62,14 @@ Items:
 
 ![power](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Powerups.png?raw=true)
 
+* Trozo final: 
+
+
 * Canguro: 
 
 ![Canguro](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Kangaroo.png?raw=true)
 
-Objetos destruibles:
+### Objetos destruibles:
 
 * Torre: ![Torre](https://i.imgur.com/OfRbHVz.png)
 
@@ -73,16 +78,16 @@ Objetos destruibles:
 * Flor amarilla: ![Flor amarilla](https://i.imgur.com/aN0r5IY.png)
 
 
-Edificios: 
+### Estructuras: 
 
 * Torre central: ![Torre central](https://i.imgur.com/N8MAMTH.gif) 
 
 * Puente: ![Puente](https://media.discordapp.net/attachments/646012727248289802/817449194457006100/Bridge.png) 
 ***
 
-### Level 1-3:
+## Level 1-3:
 
-Enemies:
+### Enemies:
 
 * Robot:![Robot](https://i.imgur.com/sIHunTI.gif)
 
@@ -92,7 +97,7 @@ Enemies:
 
 * Caracol: 
 
-Items:
+### Items:
 
 * Huevo: ![Huevo](https://i.imgur.com/dSLMqlj.png)
 
@@ -104,11 +109,13 @@ Items:
 
 ![power](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Powerups.png?raw=true)
 
+* Trozo final: 
+
 * Canguro: 
 
 ![Canguro](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Kangaroo.png?raw=true)
 
-Objetos destruibles:
+### Objetos destruibles:
 
 * Torre: ![Torre](https://i.imgur.com/OfRbHVz.png)
 
@@ -116,15 +123,15 @@ Objetos destruibles:
 
 * Flor amarilla: ![Flor amarilla](https://i.imgur.com/aN0r5IY.png)
 
-Edificios: 
+### Estructuras: 
 
 * Torre central: ![Torre central](https://i.imgur.com/N8MAMTH.gif) 
 
 * Puente: ![Puente](https://media.discordapp.net/attachments/646012727248289802/817449194457006100/Bridge.png) 
 
-### Level 1-Boss:
+## Level 1-Boss:
 
-Enemigos:
+### Enemigos:
 
 * Platano:
 
