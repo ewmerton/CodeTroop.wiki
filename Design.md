@@ -18,7 +18,11 @@ Items:
 
 * Bomba: ![Bomba](https://i.imgur.com/ggc7Tq4.png)
 
-* Moneda:
+* Moneda: ![Moneda](https://cdn.discordapp.com/attachments/646012727248289802/817456432614080544/Coins.gif)
+
+* Power-Ups: 
+
+![power](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Powerups.png?raw=true)
 
 Objetos destruibles:
 
@@ -50,7 +54,15 @@ Items:
 
 * Bomba: ![Bomba](https://i.imgur.com/ggc7Tq4.png)
 
-* Moneda:
+* Moneda: ![Moneda](https://cdn.discordapp.com/attachments/646012727248289802/817456432614080544/Coins.gif)
+
+* Power-Ups: 
+
+![power](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Powerups.png?raw=true)
+
+* Canguro: 
+
+![Canguro](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Kangaroo.png?raw=true)
 
 Objetos destruibles:
 
@@ -59,6 +71,7 @@ Objetos destruibles:
 * Flor roja: ![Flor roja](https://i.imgur.com/qqZHj1Q.png)
 
 * Flor amarilla: ![Flor amarilla](https://i.imgur.com/aN0r5IY.png)
+
 
 Edificios: 
 
@@ -85,9 +98,15 @@ Items:
 
 * Bomba: ![Bomba](https://i.imgur.com/ggc7Tq4.png)
 
-* Bola de fuego:
+* Moneda:![Moneda](https://cdn.discordapp.com/attachments/646012727248289802/817456432614080544/Coins.gif)
 
-* Moneda:
+* Power-Ups: 
+
+![power](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Powerups.png?raw=true)
+
+* Canguro: 
+
+![Canguro](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Kangaroo.png?raw=true)
 
 Objetos destruibles:
 
@@ -109,8 +128,18 @@ Enemigos:
 
 * Platano:
 
+![Platano](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Banana.png?raw=true)
 * Mono:
 
+![Mono](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Monkey.png?raw=true)
 
 ***
-Mecanicas: El jugador se mueve siempre dentro de los ejes x-y. Al colocar una bomba, esta desata unas llamas de una longitud de 3 espacios a lo largo de los ejes con el lugar de colocación de la bomba como centro. Si un objeto destruible, o un enemigo esta en el rango de las llamas, este enemigo o objeto morira, con una animación al desaparecer: ![flor desapareciendo](https://i.imgur.com/3AD09LZ.gif)
+Mecanicas: El jugador se mueve siempre dentro de los ejes x-y. Al colocar una bomba, esta desata unas llamas de una longitud de 3 espacios a lo largo de los ejes con el lugar de colocación de la bomba como centro: ![Explosion](https://cdn.discordapp.com/attachments/646012727248289802/817454550834479124/explosion.gif) 
+
+Si un objeto destruible o enemigo esta en el rango de las llamas, este enemigo o objeto morira, con una animación al desaparecer: ![flor desapareciendo](https://i.imgur.com/3AD09LZ.gif)
+
+Al contrario, si nuestro jugador entra en contacto con algún enemigo, este perdera una vida, desapareciendo del mapa con una animación: ![jugador muriendo](https://i.imgur.com/pf1QAxr.gif).
+
+Al volver a aparecer, la distribución del mapa cambiará.
+
+El objetivo es romper las torres del mapa, para desbloquear la torre central , que contiene el objeto necesario para pasarte el nivel. Al obtenerlo, aparecen unas monedas distribuidas por el mapa, que dan puntos al cogerlas, junto con un temporizador. ![Torre central](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Fragments%20with%20machine.png?raw=true)
