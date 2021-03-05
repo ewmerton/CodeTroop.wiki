@@ -1,6 +1,6 @@
 El Mega Bomberman es un juego de acción de ciencia ficción donde el personaje tiene que ir moviéndose por un escenario estatico, con scroll lateral que sigue al personaje en su movimiento.  Este tipo de juego requiere de un poco de estrategia, ya que las explosiones de las bombas te pueden dañar a ti mismo, además de los enemigos. Con un número limitado a 4  vidas, no es un juego complicado, pero requiere de algo de tu atención.
 
-Perfil Tecnico:
+**Perfil Tecnico:**
 
 •	CPU:
 
@@ -31,3 +31,12 @@ o	Sprites simultáneos en pantalla: 80/64.
 •	Sonido
 
 o	Chip de sonido principal de 6 canales FM Yamaha YM2612.
+
+
+**Historia:**
+
+Mega Bomberman fue originalmente lanzado en 1993 como Bomberman '94 para la PC-Engine (la versión japonesa de la TurboGrafx-16) solo en Japón. Luego fue convertido para Mega Drive en 1994 con una versión que sí fue publicada en región PAL y EE. UU.
+La versión de Mega Drive tuvo algunas diferencias, como menos opciones en el modo multijugador y diferentes músicas.
+La versión original del juego fue relanzada para la Consola Virtual, pero solamente los japoneses tuvieron acceso al juego hasta 2009. Fuera de Japón, su predecesor, Bomberman '93, fue lanzada en su lugar. La versión de la TurboGrafx-16 fue lanzada para los norteamericanos que tenían acceso a la Consola Virtual como un juego importado el 23 de marzo de 2009.
+La versión de la TurboGrafx-16 fue lanzada en la PlayStation Network Japonesa el 15 de julio de 2009 para la PlayStation 3 y la PlayStation Portable.
+Bomberman '94 fue el último título HuCard en ser realizado y lanzado por Hudson Soft, los diseñadores originales de la PC Engine.
