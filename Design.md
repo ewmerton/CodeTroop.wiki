@@ -58,7 +58,7 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 | Moneda| ![Moneda](https://cdn.discordapp.com/attachments/646012727248289802/817456432614080544/Coins.gif) |
 | Power-Ups| ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/PowerUps%20Sprites/Powerups.png?raw=true)|
 | Final piece| ![](https://cdn.discordapp.com/attachments/646012727248289802/817467099148451941/moon.gif) |
-| Kangaroo| ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Player%20Sprites/Kangaroo.png?raw=true) |
+| Kangaroo| ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Player%20Sprites/KangarooColor.png?raw=true) |
 
 
 ### Destroyable objects:
@@ -98,7 +98,7 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 | Moneda| ![Moneda](https://cdn.discordapp.com/attachments/646012727248289802/817456432614080544/Coins.gif) |
 | Power-Ups| ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/PowerUps%20Sprites/Powerups.png?raw=true)|
 | Final piece| ![](https://cdn.discordapp.com/attachments/646012727248289802/817467099148451941/moon.gif) |
-| Kangaroo| ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Player%20Sprites/Kangaroo.png?raw=true) |
+| Kangaroo| ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Player%20Sprites/KangarooColor.png?raw=true) |
 
 ### Destroyable objects:
 
