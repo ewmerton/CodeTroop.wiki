@@ -59,7 +59,7 @@
 [Level Completed](https://github.com/ewmerton/CodeTroop/blob/main/Audio/SFX/In%20Game%20Sound/Basic%20Sound/Audio_SFX_In-Game%20Sounds_Basic_Sounds_G_LevelCompleteSound.wav)
 
   
-* Power Ups
+* Power-Ups
 
 [Pick Power Up](https://github.com/ewmerton/CodeTroop/blob/main/Audio/SFX/In%20Game%20Sound/Power-Ups/Audio_SFX_In-Game%20Sounds_Objects_and_PowerUps_Sounds_G_PickPowerUpSound.wav)
 
@@ -94,4 +94,18 @@
 [Orb Destroyed](https://github.com/ewmerton/CodeTroop/blob/main/Audio/SFX/In%20Game%20Sound/Miscellaneous/Audio_SFX_In-Game%20Sounds_Miscellaneous_Sounds_G_OrbsDestroyedSound.wav)
 
 [Whistling End Sound](https://github.com/ewmerton/CodeTroop/blob/main/Audio/SFX/In%20Game%20Sound/Miscellaneous/Audio_SFX_In-Game%20Sounds_Miscellaneous_Sounds_G_WhistlingEndSound.wav)
+
+* Extra Points
+
+[Extra Coins Background Sound](https://github.com/ewmerton/CodeTroop/blob/main/Audio/SFX/In%20Game%20Sound/Extra%20Points/Audio_SFX_In-Game%20Sounds_Extra_Points_Sounds_G_ExtraCoinsBackgroundSound.wav)
+
+[Extra Points Step](https://github.com/ewmerton/CodeTroop/blob/main/Audio/SFX/In%20Game%20Sound/Extra%20Points/Audio_SFX_In-Game%20Sounds_Extra_Points_Sounds_G_ExtraPointsStep.wav)
+
+[Extra Points Sound](https://github.com/ewmerton/CodeTroop/blob/main/Audio/SFX/In%20Game%20Sound/Extra%20Points/Audio_SFX_In-Game%20Sounds_Extra_Points_Sounds_G_PickCoinSound.wav)
+
+### Boss Battle
+
+[Box Dropping](https://github.com/ewmerton/CodeTroop/blob/main/Audio/SFX/Boss%20Batle/Audio_SFX_Boss%20Battle%20Sounds_BB_BoxDroppingSound.wav)
+
+[Boss Death](https://github.com/ewmerton/CodeTroop/blob/main/Audio/SFX/Boss%20Batle/Audio_SFX_Boss%20Battle%20Sounds_BB_BossDeath.wav)
 
