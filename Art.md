@@ -19,7 +19,7 @@
 
 | Name|Image | Gif |
 | ------------- | ------------- | ------------- |
-| Button Tower| ![](https://i.imgur.com/hpM9cEz.png)  |  |
-| Central Tower Waiting| ![](https://i.imgur.com/bQcHSLP.gif)  | ![](https://i.imgur.com/ilJDbst.gif) |
-| Central Tower Open| ![](https://i.imgur.com/ldKQc9U.gif)  | ![](https://i.imgur.com/ilJDbst.gif) |
-| Central Tower Out| ![](https://i.imgur.com/35akr6T.gif)  | ![](https://i.imgur.com/ilJDbst.gif) |
+| Button Tower| ![](https://i.imgur.com/n53f9ke.png)  |  |
+| Central Tower Waiting| ![](https://i.imgur.com/OLjmwmt.png)  | ![](https://i.imgur.com/ww30CDx.gif) |
+| Central Tower Open| ![](https://i.imgur.com/tndRZNf.png)  | ![](https://i.imgur.com/6DiNLti.gif) |
+| Central Tower Out| ![](https://i.imgur.com/Z1a4n2z.png)  | ![](https://i.imgur.com/qXnKze2.gif) |
