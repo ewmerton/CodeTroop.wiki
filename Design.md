@@ -77,6 +77,8 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 | Central tower| ![](https://media.discordapp.net/attachments/646012727248289802/817460668336701530/centralTowerWait.gif) | 
 | Bridge|  ![Puente](https://media.discordapp.net/attachments/646012727248289802/817455206584418344/Bridge.png) |
 
+***
+
 ## Level 1-3:
 
 ### Enemies:
@@ -114,6 +116,8 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 | Central tower| ![](https://media.discordapp.net/attachments/646012727248289802/817460668336701530/centralTowerWait.gif) | 
 | Bridge|  ![Puente](https://media.discordapp.net/attachments/646012727248289802/817455206584418344/Bridge.png) |
 
+***
+
 ### Level 1-Boss:
 
 ### Enemies:
@@ -136,4 +140,9 @@ The objective is to break the towers of the map, to unlock the central tower, wh
 
 All the enemies killed, along with the flowers destroyed and the coins from the end of the level, give points to the player.
 
-When the player reunites the three fragments ![](https://cdn.discordapp.com/attachments/646012727248289802/817465473758658600/BigMoney.png) from the three areas of the level ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/StageSelectUI.png?raw=true), the boss level will appear. The player will have to damage it with his bombs to defeat it.
+When the player reunites the three fragments from the three areas of the level, the boss level will appear. The player will have to damage it with his bombs to defeat it.
+
+| Name|Image |
+| ------------- | ------------- |
+| Fragments| ![](https://cdn.discordapp.com/attachments/646012727248289802/817465473758658600/BigMoney.png) | 
+| Areas|  ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/StageSelectUI.png?raw=true) |
