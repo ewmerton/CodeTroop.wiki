@@ -153,3 +153,7 @@ When the player reunites the three fragments from the three areas of the level, 
 | ------------- | ------------- |
 | Fragments| ![](https://cdn.discordapp.com/attachments/646012727248289802/817465473758658600/BigMoney.png) | 
 | Areas|  ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/StageSelectUI.png?raw=true) |
+
+***
+
+## Controls:
