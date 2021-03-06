@@ -11,7 +11,7 @@ Mega Bomberman is a video game in the Bomberman series. It was originally releas
 
   Github: [RocDiezBorras](https://github.com/RocDiezBorras)
 
-* Pol Goñy
+* Pol Goñi
 
   Github: [polgoni1](https://github.com/polgoni1)
 
