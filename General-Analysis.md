@@ -1,50 +1,52 @@
-El Mega Bomberman es un juego de acción de ciencia ficción donde el personaje tiene que ir moviéndose por un escenario estatico, con scroll lateral que sigue al personaje en su movimiento.  Este tipo de juego requiere de un poco de estrategia, ya que las explosiones de las bombas te pueden dañar a ti mismo, además de los enemigos. Con un número limitado a 4  vidas, no es un juego complicado, pero requiere de algo de tu atención.
+Mega Bomberman is a sci-fi action game where the character has to move through a static, side-scrolling stage that follows the player's movement. This type of game requires a bit of strategy, as the explosions of the bombs can damage you as well as the enemies. Limited to 4 runs each level, it's not a difficult game, but it requires some attention from you.
 
 ![](https://as01.epimg.net/meristation/imagenes/2009/04/01/album/1238572500_572500_000001_album_normal.jpg)
 
 
-### **Perfil Tecnico:**
+### **Technical Profile:**
 
 ![Mega Drive](https://cdn.mos.cms.futurecdn.net/EL3QvrPw5FcNwkB6uR3M73-320-80.png)
 
 •	CPU:
 
-o	Motorola 68000 de 16 bits a 7,61 MHz (PAL) o 7,67 MHz (NTSC). Es el procesador central de Mega Drive.
+o	Motorola 68000 de 16 bits a 7,61 MHz (PAL) o 7,67 MHz (NTSC). It is the central processor of the Mega Drive.
 
 o	Zilog Z80 de 8 bits a 3,55 MHz (PAL) o 3,58 MHz (NTSC). 
 
-•	Memoria
+•	Memory
 
-o	RAM principal: 64 Kb.
+o	Main RAM: 64 Kb.
 
-o	RAM de Vídeo: 64 Kb.
+o	Video RAM: 64 Kb.
 
-o	RAM de Sonido: 8 Kb.
+o	Sound RAM: 8 Kb.
 
-•	Gráficos
+•	Grafics
 
-o	Un procesador VDP (Video Display Processor) es el encargado de generar y manejar los gráficos (sprites, planos de scroll, etc.).
+o	A VDP (Video Display Processor) is in charge of generating and handling the graphics (sprites, scroll planes, etc.).
 
-o	Resolución: 320 x 224, 256 x 224, 320 x 240 (solo para algunos juegos adaptados a sistemas PAL).
+o	Resolution: 320 x 224, 256 x 224, 320 x 240 (solo para algunos juegos adaptados a sistemas PAL).
 
-o	Paleta: 512, de los cuales podrán elegirse 61 para mostrarse simultáneamente con una configuración habitual, a menos que se apliquen modos especiales; 
+o	Color palette: 512, of which 61 may be chosen to be displayed simultaneously with a usual configuration unless special modes are applied; 
 
-o	Colores simultáneos en pantalla: 61 
+o	Simultaneous colors on screen: 61 
 
-o	Sprites simultáneos en pantalla: 80/64.
+o       Simultaneous on-screen sprites: 80/64.
 
-•	Sonido
+- Sound
 
-o	Chip de sonido principal de 6 canales FM Yamaha YM2612.
+o 6-channel FM Yamaha YM2612 main sound chip.
 
 
 
-### **Historia:**
+### **History:**
 
-Mega Bomberman fue originalmente lanzado en 1993 como Bomberman '94 para la PC-Engine (la versión japonesa de la TurboGrafx-16) solo en Japón. Luego fue convertido para Mega Drive en 1994 con una versión que sí fue publicada en región PAL y EE. UU.
-La versión de Mega Drive tuvo algunas diferencias, como menos opciones en el modo multijugador y diferentes músicas.
-La versión original del juego fue relanzada para la Consola Virtual, pero solamente los japoneses tuvieron acceso al juego hasta 2009. Fuera de Japón, su predecesor, Bomberman '93, fue lanzada en su lugar. La versión de la TurboGrafx-16 fue lanzada para los norteamericanos que tenían acceso a la Consola Virtual como un juego importado el 23 de marzo de 2009.
-La versión de la TurboGrafx-16 fue lanzada en la PlayStation Network Japonesa el 15 de julio de 2009 para la PlayStation 3 y la PlayStation Portable.
-Bomberman '94 fue el último título HuCard en ser realizado y lanzado por Hudson Soft, los diseñadores originales de la PC Engine.
+Mega Bomberman was originally released in 1993 as Bomberman '94 for the PC-Engine (the Japanese version of the TurboGrafx-16) in Japan only. It was then converted for Mega Drive in 1994 with a version that was released in the PAL region and USA.
+The Mega Drive version had some differences, such as fewer multiplayer options and different music.
+The original version of the game was re-released for the Virtual Console, but only the Japanese had access to the game until 2009. Outside of Japan, its predecessor, Bomberman '93, was released instead. The TurboGrafx-16 version was released for North Americans who had access to the Virtual Console as an imported game on March 23, 2009.
+The TurboGrafx-16 version was released on the Japanese PlayStation Network on July 15, 2009, for the PlayStation 3 and PlayStation Portable.
+Bomberman '94 was the last HuCard title to be made and released by Hudson Soft, the original designers of the PC Engine.
+
+Translated with www.DeepL.com/Translator (free version)
 
 ![Bomberman '94](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxvmN2fBXXs6AXIEjPkN_Te_FSWUgCGRBelQ&usqp=CAU)
