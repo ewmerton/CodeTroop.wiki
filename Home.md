@@ -2,7 +2,7 @@
 
 ![](https://images-na.ssl-images-amazon.com/images/I/51m33XuBglL._AC_SX425_.jpg)
 
-Mega Bomberman es un videojuego de la saga Bomberman . Fue originalmente lanzado en 1993 como Bomberman '94.  El juego posee un modo de un jugador y multijugador. En el modo un jugador el personaje tiene que ir moviéndose por el escenario colocando bombas que destruyen todo a su paso dentro de un cierto rango, incluidos enemigos, objetos del escenario y al propio jugador, cosa a tener en cuenta. A medida que el jugador atraviesa una serie de escenarios, con un boss al final de cada uno, ira recuperando cinco piezas para volver a unir las cinco partes separadas de la tierra. En el modo multijugador, los jugadores tratan de derrotar a sus adversarios con bombas.
+Mega Bomberman is a video game in the Bomberman series. It was originally released in 1993 as Bomberman '94.  The game has a single-player and multiplayer mode. In the single-player mode, the character has to move around the stage placing bombs that destroy everything in their path within a certain range, including enemies, stage objects, and the player himself, something to keep in mind. As the player goes through a series of stages, with a boss at the end of each one, he will recover five pieces to reunite the five separate parts of the earth. In multiplayer mode, players try to defeat their opponents with bombs.
 
 
 ### MIEMBROS DEL EQUIPO:
