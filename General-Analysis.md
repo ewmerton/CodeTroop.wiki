@@ -7,7 +7,7 @@ Mega Bomberman is a sci-fi action game where the character has to move through a
 
 ![Mega Drive](https://cdn.mos.cms.futurecdn.net/EL3QvrPw5FcNwkB6uR3M73-320-80.png)
 
-### 	CPU:
+### •	CPU:
 
 o	Motorola 68000 de 16 bits a 7,61 MHz (PAL) o 7,67 MHz (NTSC). It is the central processor of the Mega Drive.
 
