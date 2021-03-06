@@ -133,7 +133,7 @@ The player always moves along the x-y axes. When a bomb is placed, it unleashes 
 
 If a destructible object or enemy is in the range of the flames, this enemy or object will die, with an animation when disappearing: ![disappearing flower](https://i.imgur.com/3AD09LZ.gif)
 
-On the contrary, if our player comes in contact with an enemy, it will lose a life, disappearing from the map with an animation: ![player dying](https://i.imgur.com/pf1QAxr.gif).
+On the contrary, if our player comes in contact with an enemy, it will lose a life, disappearing from the map with an animation: ![player dying](https://i.imgur.com/pf1QAxr.gif)
 
 When reappearing, the distribution of the map will change.
 
