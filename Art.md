@@ -59,3 +59,11 @@
 | ------------- | ------------- | ------------- |
 | Idle| ![](https://i.imgur.com/tLS07Ul.png)  | ![](https://i.imgur.com/WKNoJRl.gif) |
 | Death| ![](https://i.imgur.com/zsEQ03S.png)  | ![](https://i.imgur.com/wZxcKKt.gif) |
+
+## Enviroment
+| Name|Image |
+| ------------- | ------------- |
+| Rock| ![](https://i.imgur.com/lRtuolL.png)  |
+| Jungle Tile Set| ![](https://i.imgur.com/IWBQnNF.png)  |
+| Boss Tile Set| ![](https://i.imgur.com/4O1KGVF.png)  |
+| Bridge| ![](https://i.imgur.com/cE8EkQu.png)  |
