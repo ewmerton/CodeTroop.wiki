@@ -141,8 +141,11 @@ The objective is to break the towers of the map, to unlock the central tower, wh
 
 All the enemies killed, along with the flowers destroyed and the coins from the end of the level, give points to the player.
 
-The player can pick up power-ups Power-Ups ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/PowerUps%20Sprites/Powerups.png?raw=true) 
-that appear on the map by destroying objects.
+The player can pick up power-ups Power-Ups that appear on the map by destroying objects.
+
+Sometimes will appear an egg ![Egg](https://i.imgur.com/dSLMqlj.png), and if the player takes it the kangaroo will appear. The kangaroo gives the player the ability to kick the bomb and jump over walls.
+
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Player%20Sprites/KangarooJump.png?raw=true)
 
 When the player reunites the three fragments from the three areas of the level, the boss level will appear. The player will have to damage it with his bombs to defeat it.
 
