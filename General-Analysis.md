@@ -7,7 +7,7 @@ Mega Bomberman is a sci-fi action game where the character has to move through a
 
 ![Mega Drive](https://cdn.mos.cms.futurecdn.net/EL3QvrPw5FcNwkB6uR3M73-320-80.png)
 
-•	CPU:
+## 	CPU:
 
 o	Motorola 68000 de 16 bits a 7,61 MHz (PAL) o 7,67 MHz (NTSC). It is the central processor of the Mega Drive.
 
@@ -21,7 +21,7 @@ o	Video RAM: 64 Kb.
 
 o	Sound RAM: 8 Kb.
 
-•	Grafics
+## •	Grafics
 
 o	A VDP (Video Display Processor) is in charge of generating and handling the graphics (sprites, scroll planes, etc.).
 
@@ -33,7 +33,7 @@ o	Simultaneous colors on screen: 61
 
 o       Simultaneous on-screen sprites: 80/64.
 
-- Sound
+## • Sound
 
 o 6-channel FM Yamaha YM2612 main sound chip.
 
@@ -47,6 +47,6 @@ The original version of the game was re-released for the Virtual Console, but on
 The TurboGrafx-16 version was released on the Japanese PlayStation Network on July 15, 2009, for the PlayStation 3 and PlayStation Portable.
 Bomberman '94 was the last HuCard title to be made and released by Hudson Soft, the original designers of the PC Engine.
 
-Translated with www.DeepL.com/Translator (free version)
+
 
 ![Bomberman '94](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxvmN2fBXXs6AXIEjPkN_Te_FSWUgCGRBelQ&usqp=CAU)
