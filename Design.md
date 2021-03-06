@@ -7,10 +7,13 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 
 ## Level 1-1:
 ### Enemies:
+| Name|Image |
+| ------------- | ------------- |
+| Bunny| ![Conejo](https://i.imgur.com/lU79flO.gif)  |
 
-* Bunny: ![Conejo](https://i.imgur.com/lU79flO.gif)
 
-* Robot:![Robot](https://i.imgur.com/sIHunTI.gif)
+
+|Robot|![Robot](https://i.imgur.com/sIHunTI.gif)|
 
 ### Items:
 
