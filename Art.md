@@ -35,3 +35,13 @@
 | Death| ![](https://i.imgur.com/iAZjgXZ.png)  |  |
 | Destroy| ![](https://i.imgur.com/JVjwwxe.png)  | ![](https://i.imgur.com/mhSv4uz.gif) |
 | Fight| ![](https://i.imgur.com/kCGN1pt.png)  | ![](https://i.imgur.com/iIxInIw.gif) |
+
+### Robot
+| Name|Image | Gif |
+| ------------- | ------------- | ------------- |
+| Move Forward| ![](https://i.imgur.com/tgJ3Qfl.png)  | ![](https://i.imgur.com/3RnRuUG.gif) |
+| Move Back| ![](https://i.imgur.com/CkEq4g1.png)  | ![](https://i.imgur.com/ea8EgEp.gif) |
+| Move Left| ![](https://i.imgur.com/JHDQvBS.png)  | ![](https://i.imgur.com/Z2JnTnw.gif) |
+| Move Right| ![](https://i.imgur.com/c4uGKsV.png)  | ![](https://i.imgur.com/bEP11mc.gif) |
+| Death| ![](https://i.imgur.com/DGgfJeE.png)  |  |
+
