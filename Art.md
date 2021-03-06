@@ -32,5 +32,6 @@
 | Move Back| ![](https://i.imgur.com/SZfIkXh.png)  | ![](https://i.imgur.com/uKSxufH.gif) |
 | Move Left| ![](https://i.imgur.com/5HWTP5b.png)  | ![](https://i.imgur.com/Xoo7OYg.gif) |
 | Move Right| ![](https://i.imgur.com/TwXDyGl.png)  | ![](https://i.imgur.com/XZrlvrx.gif) |
-| Jump Forward| ![](https://i.imgur.com/dKNeR0F.png)  |  |
-| Jump Back| ![](https://i.imgur.com/JJbgESy.png)  |  |
+| Death| ![](https://i.imgur.com/iAZjgXZ.png)  |  |
+| Destroy| ![](https://i.imgur.com/JVjwwxe.png)  | ![](https://i.imgur.com/mhSv4uz.gif) |
+| Fight| ![](https://i.imgur.com/kCGN1pt.png)  | ![](https://i.imgur.com/iIxInIw.gif) |
