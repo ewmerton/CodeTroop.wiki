@@ -22,7 +22,7 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 
 * Power-Ups: 
 
-![power](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Powerups.png?raw=true)
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/PowerUps%20Sprites/Powerups.png?raw=true)
 
 * Final Piece: 
 
