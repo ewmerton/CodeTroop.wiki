@@ -23,3 +23,14 @@
 | Central Tower Waiting| ![](https://i.imgur.com/OLjmwmt.png)  | ![](https://i.imgur.com/ww30CDx.gif) |
 | Central Tower Open| ![](https://i.imgur.com/tndRZNf.png)  | ![](https://i.imgur.com/6DiNLti.gif) |
 | Central Tower Out| ![](https://i.imgur.com/Z1a4n2z.png)  | ![](https://i.imgur.com/qXnKze2.gif) |
+
+## Enemies
+### Rabbit
+| Name|Image | Gif |
+| ------------- | ------------- | ------------- |
+| Move Forward| ![](https://i.imgur.com/5X3d0JQ.png)  | ![](https://i.imgur.com/iKxzdw0.gif) |
+| Move Back| ![](https://i.imgur.com/SZfIkXh.png)  | ![](https://i.imgur.com/uKSxufH.gif) |
+| Move Left| ![](https://i.imgur.com/5HWTP5b.png)  | ![](https://i.imgur.com/Xoo7OYg.gif) |
+| Move Right| ![](https://i.imgur.com/TwXDyGl.png)  | ![](https://i.imgur.com/XZrlvrx.gif) |
+| Jump Forward| ![](https://i.imgur.com/dKNeR0F.png)  |  |
+| Jump Back| ![](https://i.imgur.com/JJbgESy.png)  |  |
