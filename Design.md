@@ -9,68 +9,48 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 ### Enemies:
 | Name|Image |
 | ------------- | ------------- |
+| Robot| ![Robot](https://i.imgur.com/sIHunTI.gif)  |
 | Bunny| ![Conejo](https://i.imgur.com/lU79flO.gif)  |
-
-
-
-|Robot|![Robot](https://i.imgur.com/sIHunTI.gif)|
-
 ### Items:
-
-* Egg: ![Huevo](https://i.imgur.com/dSLMqlj.png)
-
-* Bomb: ![Bomba](https://i.imgur.com/ggc7Tq4.png)
-
-* Coin: ![Moneda](https://cdn.discordapp.com/attachments/646012727248289802/817456432614080544/Coins.gif)
-
-* Power-Ups: 
-
-![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/PowerUps%20Sprites/Powerups.png?raw=true)
-
-* Final Piece: 
+| Name|Image |
+| ------------- | ------------- |
+| Egg| ![Huevo](https://i.imgur.com/dSLMqlj.png) |
+| Bomb| ![Bomba](https://i.imgur.com/ggc7Tq4.png) |
+| Coin| ![Moneda](https://cdn.discordapp.com/attachments/646012727248289802/817456432614080544/Coins.gif) |
+| Power-Ups| ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/PowerUps%20Sprites/Powerups.png?raw=true) |
+| Final Piece| ![](https://cdn.discordapp.com/attachments/646012727248289802/817467099148451941/moon.gif) |
 
 ### Destroyable objects:
-
-* Tower: ![Torre](https://i.imgur.com/OfRbHVz.png)
-
-*Red flower: ![Red flower](https://i.imgur.com/qqZHj1Q.png)
-
-* Yellow flower: ![Yellow flower](https://i.imgur.com/aN0r5IY.png)
+| Name|Image |
+| ------------- | ------------- |
+| Tower |![Torre](https://i.imgur.com/OfRbHVz.png) |
+| Red flower |![Red flower](https://i.imgur.com/qqZHj1Q.png) |
+| Yellow flower |![Yellow flower](https://i.imgur.com/aN0r5IY.png) |
 
 ### Structures:
 
-* Central tower: ![Central tower](https://i.imgur.com/N8MAMTH.gif) 
+| Central tower| ![](https://media.discordapp.net/attachments/646012727248289802/817460668336701530/centralTowerWait.gif) | 
 
 ***
 
 ## Level 1-2:
 
 ### Enemies:
-
-* Robot: ![Robot](https://i.imgur.com/sIHunTI.gif)
-
-* Snail: 
-
-* Flying Enemy:
+| Name|Image |
+| ------------- | ------------- |
+| Robot| ![Robot](https://i.imgur.com/sIHunTI.gif) |
+| Snail:| 
+| Flying Enemy:| 
 
 ### Items:
 
-* Egg: ![Egg](https://i.imgur.com/dSLMqlj.png)
+| Egg| ![Egg](https://i.imgur.com/dSLMqlj.png) |
+| Bomb| ![Bomb](https://i.imgur.com/ggc7Tq4.png) |
+| Moneda| ![Moneda](https://cdn.discordapp.com/attachments/646012727248289802/817456432614080544/Coins.gif) |
+| Power-Ups| ![power](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Powerups.png?raw=true) |
+| Final piece| ![](https://cdn.discordapp.com/attachments/646012727248289802/817467099148451941/moon.gif) |
+| Kangaroo|  ![Kangaroo](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Kangaroo.png?raw=true) |
 
-* Bomb: ![Bomb](https://i.imgur.com/ggc7Tq4.png)
-
-* Moneda: ![Moneda](https://cdn.discordapp.com/attachments/646012727248289802/817456432614080544/Coins.gif)
-
-* Power-Ups: 
-
-![power](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Powerups.png?raw=true)
-
-* Final piece: 
-
-
-* Kangaroo: 
-
-![Kangaroo](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Kangaroo.png?raw=true)
 
 ### Destroyable objects:
 
@@ -83,22 +63,19 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 
 ### Structures: 
 
-* Central Tower: ![Central Tower](https://i.imgur.com/N8MAMTH.gif) 
-
+| Central tower| ![](https://media.discordapp.net/attachments/646012727248289802/817460668336701530/centralTowerWait.gif) | 
 * Bridge: ![Puente](https://media.discordapp.net/attachments/646012727248289802/817455206584418344/Bridge.png)
 
 ## Level 1-3:
 
 ### Enemies:
 
-* Robot: ![Robot](https://i.imgur.com/sIHunTI.gif)
-
-* Rabbit: ![Rabbit](https://i.imgur.com/lU79flO.gif)
-
-* Flying Enemy:
-
-* Snail: 
-
+| Name|Image |
+| ------------- | ------------- |
+| Robot| ![Robot](https://i.imgur.com/sIHunTI.gif) |
+| Bunny| ![Conejo](https://i.imgur.com/lU79flO.gif)  |
+| Snail:| 
+| Flying Enemy:| 
 ### Items:
 
 * Egg: ![Egg](https://i.imgur.com/dSLMqlj.png)
@@ -127,8 +104,7 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 
 ### Structures: 
 
-* Central Tower: ![Central Tower](https://i.imgur.com/N8MAMTH.gif) 
-
+| Central tower| ![](https://media.discordapp.net/attachments/646012727248289802/817460668336701530/centralTowerWait.gif) | 
 * Bridge: ![Puente](https://media.discordapp.net/attachments/646012727248289802/817455206584418344/Bridge.png)
 
 ### Level 1-Boss:
