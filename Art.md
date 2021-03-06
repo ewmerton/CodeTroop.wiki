@@ -15,3 +15,11 @@
 | Death| ![](https://i.imgur.com/EY03f8Q.png)  | ![](https://i.imgur.com/GHSq0YW.gif) |
 | Victory| ![](https://i.imgur.com/hAdAMVM.png)  |  |
 
+## Buildings
+
+| Name|Image | Gif |
+| ------------- | ------------- | ------------- |
+| Button Tower| ![](https://i.imgur.com/hpM9cEz.png)  |  |
+| Central Tower Waiting| ![](https://i.imgur.com/bQcHSLP.gif)  | ![](https://i.imgur.com/ilJDbst.gif) |
+| Central Tower Open| ![](https://i.imgur.com/ldKQc9U.gif)  | ![](https://i.imgur.com/ilJDbst.gif) |
+| Central Tower Out| ![](https://i.imgur.com/35akr6T.gif)  | ![](https://i.imgur.com/ilJDbst.gif) |
