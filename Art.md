@@ -67,3 +67,39 @@
 | Jungle Tile Set| ![](https://i.imgur.com/IWBQnNF.png)  |
 | Boss Tile Set| ![](https://i.imgur.com/4O1KGVF.png)  |
 | Bridge| ![](https://i.imgur.com/cE8EkQu.png)  |
+
+## Items
+
+| Name | Image | Gif |
+| ------------- | ------------- |  ------------- | 
+| Coin | ![](https://i.imgur.com/4I76xvU.png) | ![](https://media.discordapp.net/attachments/646012727248289802/817456432614080544/Coins.gif) |
+| Big Coin | ![](https://i.imgur.com/BUMQMkj.png) |  |
+| Final Piece | ![](https://cdn.discordapp.com/attachments/646012727248289802/817455607942217738/Fragments20without20the20machine.png) |  |
+| Egg | ![](https://i.imgur.com/znQmwXJ.png) | |
+
+### Flowers
+
+| Name | Image | Gif |
+| ------------- | ------------- |  ------------- | 
+| Red Flower | ![](https://i.imgur.com/RJcudtd.png) | |
+| Red Flower Death| ![](https://i.imgur.com/HnANFtz.png) | ![](https://i.imgur.com/XFr3sA4.gif) |
+| Yellow Flower | ![](https://i.imgur.com/XevOwQv.png) |  |
+| Yellow Flower Death| | |
+
+### Power Ups
+
+| Name|Image |
+| ------------- | ------------- | 
+| Power Up 1 | ![](https://i.imgur.com/T9uJst1.png) | 
+| Power Up 2 | ![](https://i.imgur.com/p2mXOG7.png) |
+| Power Up 3 | ![](https://i.imgur.com/TPRnnmC.png) |
+| Power Up 4 | ![](https://i.imgur.com/TPRnnmC.png) |
+| Power Up 5 | ![](https://i.imgur.com/XHNV37U.png) |
+| Power Up 6 | ![](https://i.imgur.com/BmdHGZW.png) |
+
+### Bomb
+
+| Name|Image | Gif |
+| ------------- | ------------- | ------------- |
+|Bomb| ![](https://i.imgur.com/hh95ThE.png)|![](https://i.imgur.com/2URMitl.gif ) |
+|Explosion|![](https://i.imgur.com/ZTqZRSg.png)| ![](https://media.discordapp.net/attachments/646012727248289802/817454550834479124/explosion.gif) |
