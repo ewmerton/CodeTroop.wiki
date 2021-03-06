@@ -45,3 +45,11 @@
 | Move Right| ![](https://i.imgur.com/c4uGKsV.png)  | ![](https://i.imgur.com/bEP11mc.gif) |
 | Death| ![](https://i.imgur.com/DGgfJeE.png)  |  |
 
+### Snail
+| Name|Image | Gif |
+| ------------- | ------------- | ------------- |
+| Move Forward| ![](https://i.imgur.com/cFpXZBU.png)  | ![](https://i.imgur.com/XZWMjF2.gif) |
+| Move Back| ![](https://i.imgur.com/RK8r5at.png)  | ![](https://i.imgur.com/DesBrqv.gif) |
+| Move Left| ![](https://i.imgur.com/4gHxyPK.png)  | ![](https://i.imgur.com/JeF1oCY.gif) |
+| Move Right| ![](https://i.imgur.com/W6MIhj3.png)  | ![](https://i.imgur.com/JnhkbCv.gif) |
+| Death| ![](https://i.imgur.com/7ZIg7Fp.png)  | ![](https://i.imgur.com/lGLlYgd.gif) |
