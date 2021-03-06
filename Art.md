@@ -53,3 +53,9 @@
 | Move Left| ![](https://i.imgur.com/4gHxyPK.png)  | ![](https://i.imgur.com/JeF1oCY.gif) |
 | Move Right| ![](https://i.imgur.com/W6MIhj3.png)  | ![](https://i.imgur.com/JnhkbCv.gif) |
 | Death| ![](https://i.imgur.com/7ZIg7Fp.png)  | ![](https://i.imgur.com/lGLlYgd.gif) |
+
+### Flying Enemy
+| Name|Image | Gif |
+| ------------- | ------------- | ------------- |
+| Idle| ![](https://i.imgur.com/tLS07Ul.png)  | ![](https://i.imgur.com/WKNoJRl.gif) |
+| Death| ![](https://i.imgur.com/zsEQ03S.png)  | ![](https://i.imgur.com/wZxcKKt.gif) |
