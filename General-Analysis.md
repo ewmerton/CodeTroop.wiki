@@ -3,17 +3,17 @@ Mega Bomberman is a sci-fi action game where the character has to move through a
 ![](https://as01.epimg.net/meristation/imagenes/2009/04/01/album/1238572500_572500_000001_album_normal.jpg)
 
 
-### **Technical Profile:**
+##  **Technical Profile:**
 
 ![Mega Drive](https://cdn.mos.cms.futurecdn.net/EL3QvrPw5FcNwkB6uR3M73-320-80.png)
 
-## 	CPU:
+### 	CPU:
 
 o	Motorola 68000 de 16 bits a 7,61 MHz (PAL) o 7,67 MHz (NTSC). It is the central processor of the Mega Drive.
 
 o	Zilog Z80 de 8 bits a 3,55 MHz (PAL) o 3,58 MHz (NTSC). 
 
-•	Memory
+### •	Memory
 
 o	Main RAM: 64 Kb.
 
@@ -21,7 +21,7 @@ o	Video RAM: 64 Kb.
 
 o	Sound RAM: 8 Kb.
 
-## •	Grafics
+### •	Grafics
 
 o	A VDP (Video Display Processor) is in charge of generating and handling the graphics (sprites, scroll planes, etc.).
 
@@ -33,13 +33,13 @@ o	Simultaneous colors on screen: 61
 
 o       Simultaneous on-screen sprites: 80/64.
 
-## • Sound
+### • Sound
 
 o 6-channel FM Yamaha YM2612 main sound chip.
 
 
 
-### **History:**
+## **History:**
 
 Mega Bomberman was originally released in 1993 as Bomberman '94 for the PC-Engine (the Japanese version of the TurboGrafx-16) in Japan only. It was then converted for Mega Drive in 1994 with a version that was released in the PAL region and USA.
 The Mega Drive version had some differences, such as fewer multiplayer options and different music.
