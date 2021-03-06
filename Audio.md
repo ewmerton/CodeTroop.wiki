@@ -109,3 +109,8 @@
 
 [Boss Death](https://github.com/ewmerton/CodeTroop/blob/main/Audio/SFX/Boss%20Batle/Audio_SFX_Boss%20Battle%20Sounds_BB_BossDeath.wav)
 
+[Energy Monkey](https://github.com/ewmerton/CodeTroop/blob/main/Audio/SFX/Boss%20Batle/Audio_SFX_Boss%20Battle%20Sounds_BB_EnergyMonkeySound.wav)
+
+[Monkey Crashing](https://github.com/ewmerton/CodeTroop/blob/main/Audio/SFX/Boss%20Batle/Audio_SFX_Boss%20Battle%20Sounds_BB_MonkeyCrashingSound.wav)
+
+[Monkey Exploding](https://github.com/ewmerton/CodeTroop/blob/main/Audio/SFX/Boss%20Batle/Audio_SFX_Boss%20Battle%20Sounds_BB_MonkeyExplodingSound.wav)
