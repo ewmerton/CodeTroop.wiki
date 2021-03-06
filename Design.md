@@ -7,11 +7,14 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 
 ## Level 1-1:
 ### Enemies:
+
 | Name|Image |
 | ------------- | ------------- |
 | Robot| ![Robot](https://i.imgur.com/sIHunTI.gif)  |
 | Bunny| ![Conejo](https://i.imgur.com/lU79flO.gif)  |
+
 ### Items:
+
 | Name|Image |
 | ------------- | ------------- |
 | Egg| ![Huevo](https://i.imgur.com/dSLMqlj.png) |
@@ -21,6 +24,7 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 | Final Piece| ![](https://cdn.discordapp.com/attachments/646012727248289802/817467099148451941/moon.gif) |
 
 ### Destroyable objects:
+
 | Name|Image |
 | ------------- | ------------- |
 | Tower |![Torre](https://i.imgur.com/OfRbHVz.png) |
@@ -29,6 +33,8 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 
 ### Structures:
 
+| Name|Image |
+| ------------- | ------------- |
 | Central tower| ![](https://media.discordapp.net/attachments/646012727248289802/817460668336701530/centralTowerWait.gif) | 
 
 ***
@@ -36,6 +42,7 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 ## Level 1-2:
 
 ### Enemies:
+
 | Name|Image |
 | ------------- | ------------- |
 | Robot| ![Robot](https://i.imgur.com/sIHunTI.gif) |
@@ -44,27 +51,31 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 
 ### Items:
 
+| Name|Image |
+| ------------- | ------------- |
 | Egg| ![Egg](https://i.imgur.com/dSLMqlj.png) |
 | Bomb| ![Bomb](https://i.imgur.com/ggc7Tq4.png) |
 | Moneda| ![Moneda](https://cdn.discordapp.com/attachments/646012727248289802/817456432614080544/Coins.gif) |
-| Power-Ups| ![power](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Powerups.png?raw=true) |
+| Power-Ups| ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/PowerUps%20Sprites/Powerups.png?raw=true)|
 | Final piece| ![](https://cdn.discordapp.com/attachments/646012727248289802/817467099148451941/moon.gif) |
-| Kangaroo|  ![Kangaroo](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Kangaroo.png?raw=true) |
+| Kangaroo| ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Player%20Sprites/Kangaroo.png?raw=true) |
 
 
 ### Destroyable objects:
 
-* Tower: ![Tower](https://i.imgur.com/OfRbHVz.png)
-
-* Red flower: ![Red flower](https://i.imgur.com/qqZHj1Q.png)
-
-* Yellow flower: ![Yellow flower](https://i.imgur.com/aN0r5IY.png)
+| Name|Image |
+| ------------- | ------------- |
+| Tower |![Torre](https://i.imgur.com/OfRbHVz.png) |
+| Red flower |![Red flower](https://i.imgur.com/qqZHj1Q.png) |
+| Yellow flower |![Yellow flower](https://i.imgur.com/aN0r5IY.png) |
 
 
 ### Structures: 
 
+| Name|Image |
+| ------------- | ------------- |
 | Central tower| ![](https://media.discordapp.net/attachments/646012727248289802/817460668336701530/centralTowerWait.gif) | 
-* Bridge: ![Puente](https://media.discordapp.net/attachments/646012727248289802/817455206584418344/Bridge.png)
+| Bridge|  ![Puente](https://media.discordapp.net/attachments/646012727248289802/817455206584418344/Bridge.png) |
 
 ## Level 1-3:
 
@@ -76,47 +87,41 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 | Bunny| ![Conejo](https://i.imgur.com/lU79flO.gif)  |
 | Snail:| 
 | Flying Enemy:| 
+
 ### Items:
 
-* Egg: ![Egg](https://i.imgur.com/dSLMqlj.png)
-
-* Bomb: ![Bomb](https://i.imgur.com/ggc7Tq4.png)
-
-* Moneda:![Moneda](https://cdn.discordapp.com/attachments/646012727248289802/817456432614080544/Coins.gif)
-
-* Power-Ups: 
-
-![power](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Powerups.png?raw=true)
-
-* Final piece: 
-
-* Kangaroo: 
-
-![Kangaroo](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Kangaroo.png?raw=true)
+| Name|Image |
+| ------------- | ------------- |
+| Egg| ![Egg](https://i.imgur.com/dSLMqlj.png) |
+| Bomb| ![Bomb](https://i.imgur.com/ggc7Tq4.png) |
+| Moneda| ![Moneda](https://cdn.discordapp.com/attachments/646012727248289802/817456432614080544/Coins.gif) |
+| Power-Ups| ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/PowerUps%20Sprites/Powerups.png?raw=true)|
+| Final piece| ![](https://cdn.discordapp.com/attachments/646012727248289802/817467099148451941/moon.gif) |
+| Kangaroo| ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Player%20Sprites/Kangaroo.png?raw=true) |
 
 ### Destroyable objects:
 
-* Tower: ![Tower](https://i.imgur.com/OfRbHVz.png)
-
-* Red flower: ![Red flower](https://i.imgur.com/qqZHj1Q.png)
-
-* Yellow flower: ![Yellow flower](https://i.imgur.com/aN0r5IY.png)
+| Name|Image |
+| ------------- | ------------- |
+| Tower |![Torre](https://i.imgur.com/OfRbHVz.png) |
+| Red flower |![Red flower](https://i.imgur.com/qqZHj1Q.png) |
+| Yellow flower |![Yellow flower](https://i.imgur.com/aN0r5IY.png) |
 
 ### Structures: 
 
+| Name|Image |
+| ------------- | ------------- |
 | Central tower| ![](https://media.discordapp.net/attachments/646012727248289802/817460668336701530/centralTowerWait.gif) | 
-* Bridge: ![Puente](https://media.discordapp.net/attachments/646012727248289802/817455206584418344/Bridge.png)
+| Bridge|  ![Puente](https://media.discordapp.net/attachments/646012727248289802/817455206584418344/Bridge.png) |
 
 ### Level 1-Boss:
 
 ### Enemies:
 
-* Platano:
-
-![Banana](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Banana.png?raw=true)
-* Monkey:
-
-![Monkey](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Monkey.png?raw=true)
+| Name|Image |
+| ------------- | ------------- |
+| Banana| ![Banana](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Banana.png?raw=true) |
+| Monkey| ![Monkey](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Monkey.png?raw=true) |
 
 ***
 Mechanics: The player always moves along the x-y axes. When a bomb is placed, it unleashes a flame of 3 spaces length along the axes with the place of bomb placement as the center: ![Explosion](https://cdn.discordapp.com/attachments/646012727248289802/817454550834479124/explosion.gif) 
@@ -127,6 +132,8 @@ On the contrary, if our player comes in contact with an enemy, it will lose a li
 
 When reappearing, the distribution of the map will change.
 
-The objective is to break the towers of the map, to unlock the central tower, which contains the necessary object to pass the level. When you get it, some coins appear distributed around the map, that give points when you take them, together with a timer. ![Central tower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Fragments%20with%20machine.png?raw=true)
+The objective is to break the towers of the map, to unlock the central tower, which contains the necessary object to pass the level. When you get it, some coins appear distributed around the map, together with a timer. ![Central tower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Fragments%20with%20machine.png?raw=true)
 
-Translated with www.DeepL.com/Translator (free version)
+All the enemies killed, along with the flowers destroyed and the coins from the end of the level, give points to the player.
+
+When the player reunites the three fragments ![](https://cdn.discordapp.com/attachments/646012727248289802/817465473758658600/BigMoney.png) from the three areas of the level ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/StageSelectUI.png?raw=true), the boss level will appear. The player will have to damage it with his bombs to defeat it.
