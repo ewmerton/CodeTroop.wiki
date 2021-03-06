@@ -141,7 +141,7 @@ The objective is to break the towers of the map, to unlock the central tower, wh
 
 All the enemies killed, along with the flowers destroyed and the coins from the end of the level, give points to the player.
 
-The player can pick up power-ups Power-Ups that appear on the map by destroying objects.
+The player can pick up power-ups Power-Ups that appear on the map by destroying objects. The Power-Ups can also be destroyed by a bomb.
 
 Sometimes will appear an egg ![Egg](https://i.imgur.com/dSLMqlj.png), and if the player takes it the kangaroo will appear. The kangaroo gives the player the ability to kick the bomb and jump over walls.
 
@@ -157,3 +157,21 @@ When the player reunites the three fragments from the three areas of the level, 
 ***
 
 ## Controls:
+* Menu:
+
+D-Pad: Move between options
+
+Start: Enter in the game
+
+A: Confirm selection.
+
+* In-Game
+
+D-Pad: Movement of the character.
+
+Start Enter-Exit the pause menu.
+
+B: Kangaroo ability.
+
+C: Drops bombs.
+
