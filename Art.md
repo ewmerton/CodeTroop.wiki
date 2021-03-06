@@ -83,8 +83,8 @@
 | ------------- | ------------- |  ------------- | 
 | Red Flower | ![](https://i.imgur.com/RJcudtd.png) | |
 | Red Flower Death| ![](https://i.imgur.com/HnANFtz.png) | ![](https://i.imgur.com/XFr3sA4.gif) |
-| Yellow Flower | ![](https://i.imgur.com/XevOwQv.png) |  |
-| Yellow Flower Death| | |
+| Yellow Flower | ![](https://i.imgur.com/XevOwQv.png) | ![](https://i.imgur.com/XFr3sA4.gif) |
+| Yellow Flower Death| ![](https://i.imgur.com/FcyvWij.png) | ![](https://i.imgur.com/gQ2ajVz.gif) |
 
 ### Power Ups
 
