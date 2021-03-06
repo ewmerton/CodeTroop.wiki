@@ -7,6 +7,26 @@ Mega Bomberman is a video game in the Bomberman series. It was originally releas
 
 ### Group Members:
 
+* Roc Díez
+
+Github: [RocDiezBorras](https://github.com/RocDiezBorras)
+
+* Pol Goñy
+
+Github: [polgoni1](https://github.com/polgoni1)
+
+* Alejandro Giralt
+
+Github: [zapper163](https://github.com/zapper163)
+
+* Rubén Ayora: 
+
+Github: [RubokiReuchi](https://github.com/RubokiReuchi)
+
+* Erik Fernandez:
+
+Github: 
+
 
 ### INDICE:
 
