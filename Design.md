@@ -1,4 +1,4 @@
-## Historia:
+## History:
 
 The people of Planet Bomberman lived in peace, protected by 5 spirits, until the evil Bagular and his army of robots invaded. The spirit images, the source of the spirits' magical powers, were destroyed, splitting Planet Bomberman into 5 parts. Bomberman arrives to restore the spirit images and reunite all the parts of Planet Bomberman.
 
@@ -46,8 +46,8 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 | Name|Image |
 | ------------- | ------------- |
 | Robot| ![Robot](https://i.imgur.com/sIHunTI.gif) |
-| Snail:| 
-| Flying Enemy:| 
+| Snail:| ![](https://i.imgur.com/iq5pD8U.gif) |
+| Flying Enemy:|  ![](https://i.imgur.com/ocfZasO.gif) | 
 
 ### Items:
 
@@ -69,7 +69,6 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 | Red flower |![Red flower](https://i.imgur.com/qqZHj1Q.png) |
 | Yellow flower |![Yellow flower](https://i.imgur.com/aN0r5IY.png) |
 
-
 ### Structures: 
 
 | Name|Image |
@@ -87,8 +86,8 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 | ------------- | ------------- |
 | Robot| ![Robot](https://i.imgur.com/sIHunTI.gif) |
 | Bunny| ![Conejo](https://i.imgur.com/lU79flO.gif)  |
-| Snail:| 
-| Flying Enemy:| 
+| Snail:| ![](https://i.imgur.com/iq5pD8U.gif) |
+| Flying Enemy:| ![](https://i.imgur.com/ocfZasO.gif) |
 
 ### Items:
 
@@ -124,11 +123,13 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 
 | Name|Image |
 | ------------- | ------------- |
-| Banana| ![Banana](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Banana.png?raw=true) |
-| Monkey| ![Monkey](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Monkey.png?raw=true) |
+| Banana| ![Banana](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Enemies%20Sprites/Banana.png?raw=true) |
+| Monkey| ![Monkey](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Enemies%20Sprites/Monkey.png?raw=true) |
 
 ***
-Mechanics: The player always moves along the x-y axes. When a bomb is placed, it unleashes a flame of 3 spaces length along the axes with the place of bomb placement as the center: ![Explosion](https://cdn.discordapp.com/attachments/646012727248289802/817454550834479124/explosion.gif) 
+## Mechanics:
+
+The player always moves along the x-y axes. When a bomb is placed, it unleashes a flame of 3 spaces length along the axes with the place of bomb placement as the center: ![Explosion](https://cdn.discordapp.com/attachments/646012727248289802/817454550834479124/explosion.gif) 
 
 If a destructible object or enemy is in the range of the flames, this enemy or object will die, with an animation when disappearing: ![disappearing flower](https://i.imgur.com/3AD09LZ.gif)
 
@@ -136,7 +137,7 @@ On the contrary, if our player comes in contact with an enemy, it will lose a li
 
 When reappearing, the distribution of the map will change.
 
-The objective is to break the towers of the map, to unlock the central tower, which contains the necessary object to pass the level. When you get it, some coins appear distributed around the map, together with a timer. ![Central tower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Fragments%20with%20machine.png?raw=true)
+The objective is to break the towers of the map, to unlock the central tower, which contains the necessary object to pass the level. When you get it, some coins appear distributed around the map, together with a timer. ![](https://cdn.discordapp.com/attachments/646012727248289802/817464086732210197/centralTower.gif)
 
 All the enemies killed, along with the flowers destroyed and the coins from the end of the level, give points to the player.
 
