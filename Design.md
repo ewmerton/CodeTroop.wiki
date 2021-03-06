@@ -1,6 +1,6 @@
 ## Historia:
 
-Los habitantes del Planeta Bomber vivían en paz, protegidos por 5 espíritus, hasta que el malvado Bagular y su ejército de robots lo invadieron. Las imágenes de los espíritus, la fuente de los poderes mágicos de los espíritus fueron destruidos, partiendo al Planeta Bomberman en 5 partes. Bomberman llega para restaurar las imágenes de los espíritus y reunir todas las partes del Planeta Bomber.
+The people of Planet Bomberman lived in peace, protected by 5 spirits, until the evil Bagular and his army of robots invaded. The spirit images, the source of the spirits' magical powers, were destroyed, splitting Planet Bomberman into 5 parts. Bomberman arrives to restore the spirit images and reunite all the parts of Planet Bomberman.
 
 ![Seleccion de mundo](https://i0.wp.com/jumafas.files.wordpress.com/2006/12/el-mundo-partido.jpg)
 
@@ -8,35 +8,35 @@ Los habitantes del Planeta Bomber vivían en paz, protegidos por 5 espíritus, h
 ## Level 1-1:
 ### Enemies:
 
-* Conejo: ![Conejo](https://i.imgur.com/lU79flO.gif)
+* Bunny: ![Conejo](https://i.imgur.com/lU79flO.gif)
 
 * Robot:![Robot](https://i.imgur.com/sIHunTI.gif)
 
 ### Items:
 
-* Huevo: ![Huevo](https://i.imgur.com/dSLMqlj.png)
+* Egg: ![Huevo](https://i.imgur.com/dSLMqlj.png)
 
-* Bomba: ![Bomba](https://i.imgur.com/ggc7Tq4.png)
+* Bomb: ![Bomba](https://i.imgur.com/ggc7Tq4.png)
 
-* Moneda: ![Moneda](https://cdn.discordapp.com/attachments/646012727248289802/817456432614080544/Coins.gif)
+* Coin: ![Moneda](https://cdn.discordapp.com/attachments/646012727248289802/817456432614080544/Coins.gif)
 
 * Power-Ups: 
 
 ![power](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Powerups.png?raw=true)
 
-* Trozo final: 
+* Final Piece: 
 
-### Objetos destruibles:
+### Destroyable objects:
 
-* Torre: ![Torre](https://i.imgur.com/OfRbHVz.png)
+* Tower: ![Torre](https://i.imgur.com/OfRbHVz.png)
 
-* Flor roja: ![Flor roja](https://i.imgur.com/qqZHj1Q.png)
+*Red flower: ![Red flower](https://i.imgur.com/qqZHj1Q.png)
 
-* Flor amarilla: ![Flor amarilla](https://i.imgur.com/aN0r5IY.png)
+* Yellow flower: ![Yellow flower](https://i.imgur.com/aN0r5IY.png)
 
-### Estructuras:
+### Structures:
 
-* Torre central: ![Torre central](https://i.imgur.com/N8MAMTH.gif) 
+* Central tower: ![Central tower](https://i.imgur.com/N8MAMTH.gif) 
 
 ***
 
@@ -44,17 +44,17 @@ Los habitantes del Planeta Bomber vivían en paz, protegidos por 5 espíritus, h
 
 ### Enemies:
 
-* Robot:![Robot](https://i.imgur.com/sIHunTI.gif)
+* Robot: ![Robot](https://i.imgur.com/sIHunTI.gif)
 
-* Caracol: 
+* Snail: 
 
-* Enemigo volador:
+* Flying Enemy:
 
 ### Items:
 
-* Huevo: ![Huevo](https://i.imgur.com/dSLMqlj.png)
+* Egg: ![Egg](https://i.imgur.com/dSLMqlj.png)
 
-* Bomba: ![Bomba](https://i.imgur.com/ggc7Tq4.png)
+* Bomb: ![Bomb](https://i.imgur.com/ggc7Tq4.png)
 
 * Moneda: ![Moneda](https://cdn.discordapp.com/attachments/646012727248289802/817456432614080544/Coins.gif)
 
@@ -62,45 +62,45 @@ Los habitantes del Planeta Bomber vivían en paz, protegidos por 5 espíritus, h
 
 ![power](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Powerups.png?raw=true)
 
-* Trozo final: 
+* Final piece: 
 
 
-* Canguro: 
+* Kangaroo: 
 
-![Canguro](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Kangaroo.png?raw=true)
+![Kangaroo](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Kangaroo.png?raw=true)
 
-### Objetos destruibles:
+### Destroyable objects:
 
-* Torre: ![Torre](https://i.imgur.com/OfRbHVz.png)
+* Tower: ![Tower](https://i.imgur.com/OfRbHVz.png)
 
-* Flor roja: ![Flor roja](https://i.imgur.com/qqZHj1Q.png)
+* Red flower: ![Red flower](https://i.imgur.com/qqZHj1Q.png)
 
-* Flor amarilla: ![Flor amarilla](https://i.imgur.com/aN0r5IY.png)
+* Yellow flower: ![Yellow flower](https://i.imgur.com/aN0r5IY.png)
 
 
-### Estructuras: 
+### Structures: 
 
-* Torre central: ![Torre central](https://i.imgur.com/N8MAMTH.gif) 
+* Central Tower: ![Central Tower](https://i.imgur.com/N8MAMTH.gif) 
 
-* Puente: ![Puente](https://media.discordapp.net/attachments/646012727248289802/817455206584418344/Bridge.png)
+* Bridge: ![Puente](https://media.discordapp.net/attachments/646012727248289802/817455206584418344/Bridge.png)
 
 ## Level 1-3:
 
 ### Enemies:
 
-* Robot:![Robot](https://i.imgur.com/sIHunTI.gif)
+* Robot: ![Robot](https://i.imgur.com/sIHunTI.gif)
 
-* Conejo: ![Conejo](https://i.imgur.com/lU79flO.gif)
+* Rabbit: ![Rabbit](https://i.imgur.com/lU79flO.gif)
 
-* Enemigo volador:
+* Flying Enemy:
 
-* Caracol: 
+* Snail: 
 
 ### Items:
 
-* Huevo: ![Huevo](https://i.imgur.com/dSLMqlj.png)
+* Egg: ![Egg](https://i.imgur.com/dSLMqlj.png)
 
-* Bomba: ![Bomba](https://i.imgur.com/ggc7Tq4.png)
+* Bomb: ![Bomb](https://i.imgur.com/ggc7Tq4.png)
 
 * Moneda:![Moneda](https://cdn.discordapp.com/attachments/646012727248289802/817456432614080544/Coins.gif)
 
@@ -108,44 +108,46 @@ Los habitantes del Planeta Bomber vivían en paz, protegidos por 5 espíritus, h
 
 ![power](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Powerups.png?raw=true)
 
-* Trozo final: 
+* Final piece: 
 
-* Canguro: 
+* Kangaroo: 
 
-![Canguro](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Kangaroo.png?raw=true)
+![Kangaroo](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Kangaroo.png?raw=true)
 
-### Objetos destruibles:
+### Destroyable objects:
 
-* Torre: ![Torre](https://i.imgur.com/OfRbHVz.png)
+* Tower: ![Tower](https://i.imgur.com/OfRbHVz.png)
 
-* Flor roja: ![Flor roja](https://i.imgur.com/qqZHj1Q.png)
+* Red flower: ![Red flower](https://i.imgur.com/qqZHj1Q.png)
 
-* Flor amarilla: ![Flor amarilla](https://i.imgur.com/aN0r5IY.png)
+* Yellow flower: ![Yellow flower](https://i.imgur.com/aN0r5IY.png)
 
-### Estructuras: 
+### Structures: 
 
-* Torre central: ![Torre central](https://i.imgur.com/N8MAMTH.gif) 
+* Central Tower: ![Central Tower](https://i.imgur.com/N8MAMTH.gif) 
 
-* Puente: ![Puente](https://media.discordapp.net/attachments/646012727248289802/817455206584418344/Bridge.png)
+* Bridge: ![Puente](https://media.discordapp.net/attachments/646012727248289802/817455206584418344/Bridge.png)
 
-## Level 1-Boss:
+### Level 1-Boss:
 
-### Enemigos:
+### Enemies:
 
 * Platano:
 
-![Platano](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Banana.png?raw=true)
-* Mono:
+![Banana](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Banana.png?raw=true)
+* Monkey:
 
-![Mono](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Monkey.png?raw=true)
+![Monkey](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Monkey.png?raw=true)
 
 ***
-Mecanicas: El jugador se mueve siempre dentro de los ejes x-y. Al colocar una bomba, esta desata unas llamas de una longitud de 3 espacios a lo largo de los ejes con el lugar de colocación de la bomba como centro: ![Explosion](https://cdn.discordapp.com/attachments/646012727248289802/817454550834479124/explosion.gif) 
+Mechanics: The player always moves along the x-y axes. When a bomb is placed, it unleashes a flame of 3 spaces length along the axes with the place of bomb placement as the center: ![Explosion](https://cdn.discordapp.com/attachments/646012727248289802/817454550834479124/explosion.gif) 
 
-Si un objeto destruible o enemigo esta en el rango de las llamas, este enemigo o objeto morira, con una animación al desaparecer: ![flor desapareciendo](https://i.imgur.com/3AD09LZ.gif)
+If a destructible object or enemy is in the range of the flames, this enemy or object will die, with an animation when disappearing: ![disappearing flower](https://i.imgur.com/3AD09LZ.gif)
 
-Al contrario, si nuestro jugador entra en contacto con algún enemigo, este perdera una vida, desapareciendo del mapa con una animación: ![jugador muriendo](https://i.imgur.com/pf1QAxr.gif).
+On the contrary, if our player comes in contact with an enemy, it will lose a life, disappearing from the map with an animation: ![player dying](https://i.imgur.com/pf1QAxr.gif).
 
-Al volver a aparecer, la distribución del mapa cambiará.
+When reappearing, the distribution of the map will change.
 
-El objetivo es romper las torres del mapa, para desbloquear la torre central , que contiene el objeto necesario para pasarte el nivel. Al obtenerlo, aparecen unas monedas distribuidas por el mapa, que dan puntos al cogerlas, junto con un temporizador. ![Torre central](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Fragments%20with%20machine.png?raw=true)
+The objective is to break the towers of the map, to unlock the central tower, which contains the necessary object to pass the level. When you get it, some coins appear distributed around the map, that give points when you take them, together with a timer. ![Central tower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Fragments%20with%20machine.png?raw=true)
+
+Translated with www.DeepL.com/Translator (free version)
