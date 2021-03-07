@@ -2,6 +2,19 @@
 
 Bomberman is a pixel art game. The overall design is much more colorful and composed of a greater number of ornaments on screen, with a more stylized finish of all the sprites, including that of Bomberman himself, who appears in a less rounded shape than usual. Compared to previous releases, this edition looks more beautiful than the previous one.
 
+There is also a noticeable difference in the colors used in the PC Engine version, Bomberman '94, and those used in the mega drive port titled Mega Bomberman.
+
+### Level 1-1 in Bomberman '94:
+
+![](https://static.wikia.nocookie.net/bomberman/images/c/c1/94_1_1.png/revision/latest/scale-to-width-down/256?cb=20131018015006)
+
+### Level 1-1 in Mega Bomberman:
+
+![](https://www.retrogamer.net/wp-content/uploads/2013/10/megabomberman.gif)
+
+***
+
+# Sprites
 
 ## Character
 
@@ -102,3 +115,23 @@ Bomberman is a pixel art game. The overall design is much more colorful and comp
 | ------------- | ------------- | ------------- |
 |Bomb| ![](https://i.imgur.com/hh95ThE.png)|![](https://i.imgur.com/2URMitl.gif ) |
 |Explosion|![](https://i.imgur.com/ZTqZRSg.png)| ![](https://media.discordapp.net/attachments/646012727248289802/817454550834479124/explosion.gif) |
+
+***
+
+## Levels:
+
+The three levels of the first world, Jumming Jungle, use a similar aesthetic. The only difference is the appearance of a bridge in the level 1-2 that separates the two different areas of the map. While you are on the bridge you cannot place bombs, and the explosions of these will never reach the bridge. In level 1-3 also appears a door which allows you to access the other zone of the level once you have defeated all the enemies in the current zone.
+
+Note: We are using the Bomberman '94 images
+
+### Level 1-1:
+
+![](https://static.wikia.nocookie.net/bomberman/images/c/c1/94_1_1.png/revision/latest/scale-to-width-down/256?cb=20131018015006)
+
+### Level 1-2:
+
+![](https://static.wikia.nocookie.net/bomberman/images/f/f7/94_1_2.png/revision/latest/scale-to-width-down/310?cb=20131018015115)
+
+### Level 1-3:
+
+![](https://static.wikia.nocookie.net/bomberman/images/0/0c/94_1_3_A.png/revision/latest/scale-to-width-down/256?cb=20131018015147) ![](https://static.wikia.nocookie.net/bomberman/images/d/d0/94_1_3_B.png/revision/latest/scale-to-width-down/256?cb=20131018015241)
