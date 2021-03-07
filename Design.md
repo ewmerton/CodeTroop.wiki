@@ -123,8 +123,7 @@ The people of Planet Bomberman lived in peace, protected by 5 spirits, until the
 
 | Name|Image |
 | ------------- | ------------- |
-| Banana| ![Banana](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Enemies%20Sprites/Banana.png?raw=true) |
-| Monkey| ![Monkey](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Enemies%20Sprites/Monkey.png?raw=true) |
+|Saru and Bananancher | ![](https://static.wikia.nocookie.net/bomberman/images/c/c2/Bananahhasprite.png/revision/latest/scale-to-width-down/140?cb=20131016201058) |
 
 ***
 ## Mechanics:
