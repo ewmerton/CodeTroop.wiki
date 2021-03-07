@@ -2,6 +2,12 @@
 
 ## Workflow of menus:
 
+![](https://github.com/AdriaSeSa/Chaketeros/raw/main/Images/WikiImages/Intro_Screenshot.bmp)
+
+The first thing we see when we start the game is a cinematic where we can see what looks like a meteorite crashing into the earth and dividing it into five fragments. 
+
+
+
 ## HUD Analysis: 
 
 En la primera área del Bomberman '94 encontramos el Mori Mori Forest, también conocido como Jammin 'Jungle. Es un bosque frondoso que controla la calidad del aire de Planet Bomber. Los jefes de esta área son Saru y Bananacher que intentaran derrotarnos a toda costa.
