@@ -1,8 +1,6 @@
 # ART
 
-The overall design is much more colorful and composed of a greater number of ornaments on screen, resulting more attractive as a whole than in previous installments. 
-
-The more stylized finish of all the sprites, including that of Bomberman himself, who appears in a less rounded shape than usual, is noticeable and appreciated.
+Bomberman is a pixel art game. The overall design is much more colorful and composed of a greater number of ornaments on screen, with a more stylized finish of all the sprites, including that of Bomberman himself, who appears in a less rounded shape than usual. Compared to previous releases, this edition looks more beautiful than the previous one.
 
 
 ## Character
@@ -74,7 +72,6 @@ The more stylized finish of all the sprites, including that of Bomberman himself
 | Bridge| ![](https://i.imgur.com/cE8EkQu.png)  |
 
 ## Items
-
 | Name | Image | Gif |
 | ------------- | ------------- |  ------------- | 
 | Coin | ![](https://i.imgur.com/4I76xvU.png) | ![](https://media.discordapp.net/attachments/646012727248289802/817456432614080544/Coins.gif) |
@@ -83,7 +80,6 @@ The more stylized finish of all the sprites, including that of Bomberman himself
 | Egg | ![](https://i.imgur.com/znQmwXJ.png) | |
 
 ### Flowers
-
 | Name | Image | Gif |
 | ------------- | ------------- |  ------------- | 
 | Red Flower | ![](https://i.imgur.com/RJcudtd.png) | |
@@ -92,7 +88,6 @@ The more stylized finish of all the sprites, including that of Bomberman himself
 | Yellow Flower Death| ![](https://i.imgur.com/FcyvWij.png) | ![](https://i.imgur.com/gQ2ajVz.gif) |
 
 ### Power Ups
-
 | Name|Image |
 | ------------- | ------------- | 
 | Power Up 1 | ![](https://i.imgur.com/T9uJst1.png) | 
@@ -103,7 +98,6 @@ The more stylized finish of all the sprites, including that of Bomberman himself
 | Power Up 6 | ![](https://i.imgur.com/BmdHGZW.png) |
 
 ### Bomb
-
 | Name|Image | Gif |
 | ------------- | ------------- | ------------- |
 |Bomb| ![](https://i.imgur.com/hh95ThE.png)|![](https://i.imgur.com/2URMitl.gif ) |
