@@ -76,6 +76,12 @@ There is also a noticeable difference in the colors used in the PC Engine versio
 | Idle| ![](https://i.imgur.com/tLS07Ul.png)  | ![](https://i.imgur.com/WKNoJRl.gif) |
 | Death| ![](https://i.imgur.com/zsEQ03S.png)  | ![](https://i.imgur.com/wZxcKKt.gif) |
 
+### Boss
+| Name|Image |
+| ------------- | ------------- |
+| Banana| ![Banana](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Enemies%20Sprites/Banana.png?raw=true) |
+| Monkey| ![Monkey](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Enemies%20Sprites/Monkey.png?raw=true) |
+
 ## Enviroment
 | Name|Image |
 | ------------- | ------------- |
