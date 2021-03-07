@@ -2,7 +2,7 @@
 
 ## Character
 
-| Name|Image | Gif |
+| Name|Image | Gif|
 | ------------- | ------------- | ------------- |
 | Move Forward| ![](https://i.imgur.com/hpM9cEz.png)  | ![](https://i.imgur.com/ilJDbst.gif) |
 | Move Back| ![](https://i.imgur.com/WxRubV4.png)  | ![](https://i.imgur.com/zKOs4jr.gif) |
