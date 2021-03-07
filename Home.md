@@ -32,7 +32,7 @@ Mega Bomberman is a video game in the Bomberman series. It was originally releas
 
 [1.General Analysis](https://github.com/ewmerton/CodeTroop/wiki/1.-General-Analysis)
 
-[2.Design](https://github.com/ewmerton/CodeTroop/wiki/3.-Design)
+[2.Design](https://github.com/ewmerton/CodeTroop/wiki/2.-Design)
 
 [3.UI](https://github.com/ewmerton/CodeTroop/wiki/4.-Ui)
 
