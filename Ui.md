@@ -4,9 +4,24 @@
 
 ![](https://github.com/AdriaSeSa/Chaketeros/raw/main/Images/WikiImages/Intro_Screenshot.bmp)
 
-The first thing we see when we start the game is a cinematic where we can see what looks like a meteorite crashing into the earth and dividing it into five fragments. 
+The first thing we see when we start the game is a video where we can see what looks like a meteorite crashing into the earth and dividing it into five fragments. 
 
 
+![](https://github.com/AdriaSeSa/Chaketeros/raw/main/Images/WikiImages/MainTitleScreen.jpg)
+
+The next thing that appears is the title screen. You can see the five fragments of the earth mentioned before on the backside of the screen. Here we can select whether we want to play the story mode (normal game) or the multiplayer mode (battle game).
+
+![](https://github.com/AdriaSeSa/Chaketeros/raw/main/Images/WikiImages/SelectArea_Screenshot.bmp)
+
+Once we select to play the story mode, the world selection scene appears. Here we can select which world we want to play. The worlds will be unlocked as we defeat the bosses.
+
+![](https://github.com/AdriaSeSa/Chaketeros/raw/main/Images/WikiImages/SelectStage_Screenshot.bmp)
+
+Once the world is selected, the stage selection scene appears. Here we can choose which part of the world to play.
+
+![](https://github.com/AdriaSeSa/Chaketeros/raw/main/Images/WikiImages/GameOver_Screenshot.bmp)
+
+If we lose all the lives, the following screen will appear indicating Game Over and the amount of points we have obtained.
 
 ## HUD Analysis: 
 
