@@ -122,7 +122,8 @@ There is also a noticeable difference in the colors used in the PC Engine versio
 
 The three levels of the first world, Jumming Jungle, use a similar aesthetic. The only difference is the appearance of a bridge in the level 1-2 that separates the two different areas of the map. While you are on the bridge you cannot place bombs, and the explosions of these will never reach the bridge. In level 1-3 also appears a door which allows you to access the other zone of the level once you have defeated all the enemies in the current zone.
 
-Note: We are using the Bomberman '94 images
+The boss area is the same as the one used for all bosses in the game. The only difference between them is the color scheme used, which fits the aesthetics of the World (in the Jumming Jungle world, greenish tones).
+
 
 ### Level 1-1:
 
@@ -135,3 +136,10 @@ Note: We are using the Bomberman '94 images
 ### Level 1-3:
 
 ![](https://static.wikia.nocookie.net/bomberman/images/0/0c/94_1_3_A.png/revision/latest/scale-to-width-down/256?cb=20131018015147) ![](https://static.wikia.nocookie.net/bomberman/images/d/d0/94_1_3_B.png/revision/latest/scale-to-width-down/256?cb=20131018015241)
+
+### Level 1-Boss:
+
+![](https://static.wikia.nocookie.net/bomberman/images/b/b3/94_stage_1_boss.png/revision/latest/scale-to-width-down/256?cb=20131016225354)
+
+Note: We are using the Bomberman '94 images
+
