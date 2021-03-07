@@ -1,5 +1,10 @@
 # ART
 
+The overall design is much more colorful and composed of a greater number of ornaments on screen, resulting more attractive as a whole than in previous installments. 
+
+The more stylized finish of all the sprites, including that of Bomberman himself, who appears in a less rounded shape than usual, is noticeable and appreciated.
+
+
 ## Character
 
 | Name|Image | Gif|
